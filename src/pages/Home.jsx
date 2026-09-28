@@ -1,9 +1,7 @@
-import { Link, NavLink } from "react-router";
 import About from "../components/About";
 import Hero from "../components/Hero";
 import Stack from "../components/Stack";
 import Contact from "./Contact";
-import { projects } from "../../data/projects";
 import Button from "../atoms/Button";
 import buttonStyles from "../atoms/styles/Button.module.css";
 import { useTranslation, Trans } from "react-i18next";
