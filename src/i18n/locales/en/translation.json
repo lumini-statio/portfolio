@@ -11,7 +11,7 @@
     },
     "about": {
         "label": "Quién Soy",
-        "title": "Sobre Mí",
+        "title": "About Me",
         "bio": {
         "p1": "I'm <strong>Emilio Luna</strong>, a <strong>4 years of experience</strong> Backend Developer and Tech Leader working at the <strong>Airport Security Police</strong>. My day-to-day sits at the intersection of software engineering and high-stakes operations, where reliability isn't optional.",
         "p2": "I enjoy building projects that make a real difference for people: from AI-powered recognition systems to real-time communication tools and productivity apps.",
